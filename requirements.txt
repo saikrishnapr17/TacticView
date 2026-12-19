@@ -1,0 +1,11 @@
+ultralytics>=8.4,<9
+torch>=2.16
+opencv-python-headless>=5.1
+numpy>=2.5
+scikit-learn>=1.10
+httpx>=0.29
+PySide6>=6.12
+mss>=10.2
+pynput>=1.8
+mlx-vlm>=0.8.5
+huggingface-hub>=2.8
